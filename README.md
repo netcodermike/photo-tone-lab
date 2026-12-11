@@ -17,7 +17,7 @@ The first command installs the locked dependencies. The second opens the desktop
 
 ## Use the app
 
-Open a local raster image or use the sample illustration. Adjust brightness, contrast, saturation, and the sepia-based warmth effect. Toggle the comparison to view the full edited frame. Reset restores the starting settings. Export saves the edited raster without guides or histogram.
+Open a local raster image or use the sample illustration. Adjust brightness, contrast, saturation, and the sepia-based warmth effect. Move the **Before image** slider to compare any part of the frame or hide the comparison to see only the edit. The histogram counts all nontransparent pixels in the edited raster. Reset restores the starting settings. Export saves the edited raster without guides or histogram.
 
 Images larger than 2400 pixels on their longest side are scaled on import. Export is PNG without source metadata.
 
@@ -32,6 +32,7 @@ Images larger than 2400 pixels on their longest side are scaled on import. Expor
 
 ```sh
 npm test
+node --test tool.test.js
 ```
 
 The test starts an offscreen Electron window, changes a real editor control, verifies the resulting artwork, and checks the encoded export. On a headless Linux host with Xvfb, use `xvfb-run -a npm test`.
